@@ -74,7 +74,7 @@ The purpose of the platform is to:
 - Therapists should be able to fill out a form (that differs based on therapy) for a patient based on what happened in the session
 - Therapists should be able to view a patient's notes
 
-## User Information
+## User Accounts
 - User service and Admin should be able to see all users & search for a user based on name
 - User service and Admin should be able to see a user's information, including the following information:
   - Name
@@ -108,7 +108,9 @@ The purpose of the platform is to:
 ## Scheduling
 - 
 
-## Notifications
+## Other
+- Platform should notify parents when a session is scheduled, cancelled, or upcoming
+- Users should be able to change languages from English to Spanish and vice versa
 
 
 # Third Party Integrations
