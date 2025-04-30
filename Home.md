@@ -32,7 +32,45 @@ The purpose of the platform is to:
 - Can view edit their profile information
 
 # Functional Requirements
---
+## Contact Form
+-[ ] New patients/parents with an existing account can fill out a form including the following information:
+  - Full name (First, middle initial, and last name)
+  - Date of birth
+  - Gender
+  - Address
+  - Parent’s name
+  - ID number
+  - Social security number
+  - Medical Insurance “Administradoras de Riesgos de Salud” (ARS name)
+  - Email
+  - Phone number
+  - Nationality
+  - Insurance company:
+    - SENASA contributivo
+    - SENASA subsidiado
+    - ARS HUMANO
+    - MAPFRE
+    - LA MONUMENTAL
+    - ARS Universal
+    - ARS Meta Salud
+    - ARS Plan Salud Banco Central
+    - RENACER
+    - Otro
+  - “Do you want to perform a Diagnostic Evaluation on the patient?”
+  - Patient diagnosed? 
+  - Medical records
+  - Comments from parents with information for therapist
+  - Preferred therapies:
+    - Early intervention
+    - Behavior therapy
+    - Occupational therapy
+    - Language therapy
+    - Learning Therapy
+    - Independent Living Training Service
+    - Social skills therapy
+
+
+
 # Third Party Integrations
 --
 # Tech Stack
