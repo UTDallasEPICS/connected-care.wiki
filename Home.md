@@ -33,7 +33,7 @@ The purpose of the platform is to:
 
 # Functional Requirements
 ## Contact Form
--[ ] New patients/parents with an existing account can fill out a form including the following information:
+- [ ] New patients/parents with an existing account can fill out a form including the following information:
   - Full name (First, middle initial, and last name)
   - Date of birth
   - Gender
