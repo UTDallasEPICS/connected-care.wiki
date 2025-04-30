@@ -75,6 +75,10 @@ The purpose of the platform is to:
 - Therapists should be able to view a patient's notes
 
 ## User Accounts
+- Parents/patients should be able to create non-employee accounts
+- IT support should be able to create staff accounts
+- Users should be able to edit their own profile information
+- Parents should be able to manage multiple child accounts
 - User service and Admin should be able to see all users & search for a user based on name
 - User service and Admin should be able to see a user's information, including the following information:
   - Name
@@ -106,7 +110,14 @@ The purpose of the platform is to:
   - Medical records
 
 ## Scheduling
-- 
+- User service and Admin should be able to view and filter all available sessions
+- User service should be able to create and edit appointment information, including:
+  - Session type
+  - Therapist running the session
+  - Time and duration (in minutes)
+  - Maximum amount of patients
+  - Whether or not it's recurring
+- Calendar should allow patients, therapists, and coordinators to view the sessions that they're in
 
 ## Other
 - Platform should notify parents when a session is scheduled, cancelled, or upcoming
