@@ -79,7 +79,7 @@ The purpose of the platform is to:
 - IT support should be able to create staff accounts
 - Users should be able to edit their own profile information
 - Parents should be able to manage multiple child accounts
-- User service and Admin should be able to see all users & search for a user based on name
+- User service and Admin should be able to see all users & search for a user based on age, therapies, gender, and/or therapist
 - User service and Admin should be able to see a user's information, including the following information:
   - Name
   - Date of birth
