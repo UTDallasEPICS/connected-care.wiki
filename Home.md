@@ -33,7 +33,7 @@ The purpose of the platform is to:
 
 # Functional Requirements
 ## Contact Form
-- [ ] New patients/parents with an existing account can fill out a form including the following information:
+- New patients/parents with an existing account can fill out a form including the following information:
   - Full name (First, middle initial, and last name)
   - Date of birth
   - Gender
@@ -68,7 +68,47 @@ The purpose of the platform is to:
     - Learning Therapy
     - Independent Living Training Service
     - Social skills therapy
+- Platform should store above information for the staff (admin/user service/IT support/therapist/coordinator) to view 
 
+## Therapy Notes
+- Therapists should be able to fill out a form (that differs based on therapy) for a patient based on what happened in the session
+- Therapists should be able to view a patient's notes
+
+## User Information
+- User service and Admin should be able to see all users & search for a user based on name
+- User service and Admin should be able to see a user's information, including the following information:
+  - Name
+  - Date of birth
+  - Gender
+  - Parent's name
+  - Contact information
+    - Email
+    - Phone number
+    - Whatsapp
+  - Nationality
+  - Sponsor (if sponsor exists)
+  - Medical records
+- Therapists/Coordinators should be able to see the information of patients in their session, including the following information:
+  - Name
+  - Date of birth
+  - Parent's name
+  - Phone number
+- Patients should be able to see and edit their own profile, including the following information:
+  - Name
+  - Date of birth
+  - Gender
+  - Parent's name
+  - Contact information
+    - Email
+    - Phone number
+    - Whatsapp
+  - Nationality
+  - Medical records
+
+## Scheduling
+- 
+
+## Notifications
 
 
 # Third Party Integrations
