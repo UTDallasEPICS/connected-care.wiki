@@ -11,7 +11,7 @@ The purpose of the platform is to:
 - Can view all client/patient information
 - Can view current schedule for all users
 
-### User service/User support
+### User service
 - Can view all client/patient information
 - Can view and edit current schedule for all users
 
