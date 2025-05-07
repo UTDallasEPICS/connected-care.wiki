@@ -127,4 +127,5 @@ The purpose of the platform is to:
 # Third Party Integrations
 --
 # Tech Stack
---
+- Frontend/Backend - Nuxt.js
+- Database - SQLite and Prisma
