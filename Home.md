@@ -72,7 +72,28 @@ The purpose of the platform is to:
 - Platform should store above information for the staff (admin/user service/IT support/therapist/coordinator) to view 
 
 ## Therapy Notes
-- Therapists should be able to fill out a form (that differs based on therapy) for a patient based on what happened in the session
+- Therapists should be able to fill out a form (that differs based on therapy) for a patient based on what happened in the session, with the following information
+  - Patient information
+    - Full name
+    - Age
+    - Date of birth
+    - Diagnosis
+    - Record number
+    - Gender
+    - Medication
+    - Allergies
+    - Diet
+    - Parent/Guardian's name
+    - Therapy (drilldown)
+    - Other therapies the patient is taking
+  - Date filled
+  - Objectives worked on (drilldown, options according to therapy)
+    - Under each objective, option to add more detail
+  - Reinforcers used (if applicable)
+  - Goals achieved
+  - Progress notes (what happened in therapy)
+  - Objectives for next therapy
+  - General observation
 - Therapists should be able to view a patient's notes
 
 ## User Accounts
