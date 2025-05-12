@@ -42,11 +42,10 @@ The purpose of the platform is to:
   - Parent’s name
   - ID number
   - Social security number
-  - Medical Insurance “Administradoras de Riesgos de Salud” (ARS name)
   - Email
   - Phone number
   - Nationality
-  - Insurance company:
+  - Medical Insurance “Administradoras de Riesgos de Salud” (ARS name):
     - SENASA contributivo
     - SENASA subsidiado
     - ARS HUMANO
