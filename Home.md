@@ -143,7 +143,7 @@ The purpose of the platform is to:
 ## Other
 - Platform should notify parents when a session is scheduled, cancelled, or upcoming
 - Users should be able to change languages from English to Spanish and vice versa
-- Platform should notify user service when it's a user's birthday
+- Platform should notify user service when its a user's birthday
 
 
 # Third Party Integrations
