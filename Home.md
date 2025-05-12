@@ -17,6 +17,7 @@ The purpose of the platform is to:
 
 ### IT support
 - Can create admin accounts
+- Can create new therapy types
 
 ### Therapists/Coordinators
 - Can view client/patient information of patients that are in their session
