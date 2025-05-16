@@ -23,15 +23,15 @@ This section shows the organization of the database in the repository. This data
 
 | Column  | Description |
 | ------------- | ------------- |
-| id | unique ID for each user |
+| id | Primary Key |
 | fName | First Name |
 | mInit | Middle Initial (optional) |
 | lName | Last Name |
 | email | Email Address (optional) |
 | phone | Phone Number |
 | whatsApp | WhatsApp Profile (optional) |
-| contactPref | Preferred Contact |
-| type | Type of user; Three choices (from enum): therapist, user services or admin |
-| Specializations | Content Cell  |
-| Sessions | Content Cell  |
-| NonEmployee | Content Cell  |
+| contactPref | Preferred Contact (Three choices (from enum): email, phone number, or WhatsApp) |
+| type | Type of user (Three choices (from enum): therapist, user services or admin) |
+| Specializations | list of therapy specializations (optional; references Specialization table) |
+| Sessions | list of sessions (references Session table) |
+| NonEmployee | more personal details (optional; references NonEmployee table) |
