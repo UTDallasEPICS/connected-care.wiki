@@ -1,5 +1,5 @@
 # Admin
-![](blob:https://imgur.com/00f3cd8a-10e4-4b76-abb8-92ea507d9233)
+![](https://imgur.com/Poj2w3G)
 
 # User Service
 
