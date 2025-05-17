@@ -31,6 +31,9 @@ To Do:
 - viewContactForms
 - scheduleView
 
+To Do:
+- Remove progress reports/refactor it into therapy notes
+
 # Parent
 ![image](https://github.com/UTDallasEPICS/manos-unidas-for-autismo/blob/stage/docs/s25_workflow_parent.png?raw=true)
 To Do: 
