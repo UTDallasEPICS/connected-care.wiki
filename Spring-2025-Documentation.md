@@ -5,12 +5,12 @@
 This section shows the organization of the database in the repository. This database helps with scheduling appointments and managing different profiles (Admin, User service/support, therapist, sponsor, patient, and parent). The different tables in the database and the relationships between them are shown below. 
 
 ## The tables:
-- User - Used to manage all users on the website
+- User - Used to allow access to all users on the website
 - NonEmployee - Used to keep track of users who need to have more personal information (patients and parents)
 - PostCodeCity - Used to keep track of postal codes (collected on the contact form)
 - Patient - Used to manage patients (data collected from contact form; used for assigning appointments/therapists)
 - Specialization - Gives therapists different specializations (not enum since specializations need to be added over time)
-- Session - Manages the appointments and session
+- Session - Used to manage appointments and sessions
 - SessionType - Used to store details about the session
 - SessionPatient - Assigns patients and therapists to sessions
 - MedicalRecord - Stores medical records for patients
@@ -31,7 +31,7 @@ This section shows the organization of the database in the repository. This data
 | phone | Phone Number |
 | whatsApp | WhatsApp Profile (optional) |
 | contactPref | Preferred Contact (Three choices (from enum): email, phone number, or WhatsApp) |
-| type | Type of user (Three choices (from enum): therapist, user services or admin) |
+| type | Type of user (optional; Three choices (from enum): therapist, user services or admin) |
 | Specializations | List of therapy specializations (optional; references `Specialization` table) |
 | Sessions | List of sessions (references `Session` table) |
 | NonEmployee | More personal details (optional; references `NonEmployee` table) |
@@ -50,7 +50,7 @@ This section shows the organization of the database in the repository. This data
 | buildingNum | Building number of Address (optional) |
 | PostCode | Postal Code of Address |
 | PostCodeCity | Stores the city and postal code (references `PostCodeCity.postCode`) |
-| Children | List of patients who are children (if the user is a parent; references `Patient` table) |
+| Children | List of children who are patients (if the user is a parent; references `Patient` table) |
 | Patient | More personal details for patients (optional; references `Patient` table) |
 
 
@@ -61,7 +61,7 @@ This section shows the organization of the database in the repository. This data
 | ------------- | ------------- |
 | postCode | Primary Key; Postal Code |
 | city | City of the Address |
-| person | User with this Postal Code (references `NonEmployee` table) |
+| person | List of users with this Postal Code (references `NonEmployee` table) |
 
 ###   
 ### Patient
@@ -77,7 +77,7 @@ This section shows the organization of the database in the repository. This data
 | ProgressReports | List of Progress Reports for the patient (references `Report` table) |
 | ContactForm | Stores more data from the ContactForm (optional; references `ContactForm` table) |
 | sponsorId | ID of the sponsor (optional) |
-| Sponsor | The details of the sponsor (optional; references `Sponsor` table) |
+| Sponsor | The details of the sponsor (optional; reference to `Sponsor.id`) |
 | Parents | Parents of the patient (references `NonEmployee` table) |
 
 
@@ -100,7 +100,7 @@ This section shows the organization of the database in the repository. This data
 | id | Primary Key |
 | time | Time when the Session is scheduled |
 | duration | Duration of the Session |
-| comment | Comments made during the session |
+| comment | Comments made during the session (optional) |
 | maxAttendance | Maximum number of patients in the session |
 | typeId | ID of Session Type |
 | Type| Session Type details (reference to `SessionType.id`) |
@@ -186,7 +186,16 @@ This section shows the organization of the database in the repository. This data
 | returnPatient | Is the patient a returning patient? |
 | wantsEval | Does the patient want a diagnostic evaluation? |
 | insurance | Insurance of patient (Several options (from enum)) |
-| comment| Comments made by the patient on the contact form |
+| comment| Comments made by the patient on the contact form (optional) |
 | status | Status of the application (Three options (from enum): processing, scheduling, and completed) |
 | patientId | ID of the patient of the ContactForm |
 | Patient | Patient details (reference to `Patient.id`) |
+
+
+## Entity-Relationship (ER) Diagram
+This diagram shows in visual detail the relationships between each table and the organization of the data.
+![manos-db-s2025](https://github.com/user-attachments/assets/f699ed61-4f84-4300-8060-a714c658373c)
+
+
+
+Created By: Sreeja Amaresam
