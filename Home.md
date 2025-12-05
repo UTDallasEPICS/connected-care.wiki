@@ -31,6 +31,7 @@ The purpose of the platform is to:
 ### Patient
 - Can view own schedule
 - Can view edit their profile information
+- Can view recommendations given by the therapist
 
 # Functional Requirements
 ## Contact Form
