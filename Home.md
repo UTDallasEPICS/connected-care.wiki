@@ -141,6 +141,13 @@ The purpose of the platform is to:
   - Whether or not it's recurring
 - Calendar should allow patients, therapists, and coordinators to view the sessions that they're in
 
+## Translation
+The English to Spanish translation pipeline is as follows:
+
+For every piece of user-facing text:
+
+Populate the localized files using `npm run i18n:fill`. Then for every key without a value, fill in the value according to the respective localized file, using DeepL translator. (There is a small helper script to assist with the process that involves copy/pasting straight from the DeepL Web Translator, but due to the nature of the pipeline, it is not very reliable especially if you happen to do something as simple as fix a typo within a string in any component or page) Then, run `npm run dev -- -o` (`npx nuxt dev -o` will not work unless you did not use my helper script).
+
 ## Other
 - Platform should notify parents when a session is scheduled, cancelled, or upcoming
 - Users should be able to change languages from English to Spanish and vice versa
